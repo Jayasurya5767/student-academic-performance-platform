@@ -1,0 +1,5 @@
+package com.edupulse.attendance.repository;
+
+public interface AttendanceRepository {
+
+}

@@ -1,0 +1,20 @@
+# STS / Eclipse
+.metadata/
+.settings/
+.project
+.classpath
+.factorypath
+
+# Build files
+target/
+build/
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

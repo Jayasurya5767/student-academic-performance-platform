@@ -1,0 +1,5 @@
+package com.edupulse.auth.repository;
+
+public interface UserRepository {
+
+}

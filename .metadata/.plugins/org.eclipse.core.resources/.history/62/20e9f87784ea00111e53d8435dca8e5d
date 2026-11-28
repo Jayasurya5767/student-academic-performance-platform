@@ -1,0 +1,5 @@
+package com.edupulse.attendance.service;
+
+public class AttendanceService {
+
+}

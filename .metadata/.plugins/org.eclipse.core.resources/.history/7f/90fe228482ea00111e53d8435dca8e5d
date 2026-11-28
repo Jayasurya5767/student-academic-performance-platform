@@ -1,0 +1,5 @@
+package com.edupulse.student.controller;
+
+public class StudentController {
+
+}

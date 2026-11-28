@@ -1,0 +1,5 @@
+package com.edupulse.auth.entity;
+
+public class User {
+
+}

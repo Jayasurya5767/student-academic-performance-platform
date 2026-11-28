@@ -1,0 +1,5 @@
+package com.edupulse.student.entity;
+
+public class Student {
+
+}

@@ -1,0 +1,9 @@
+package com.edupulse.attendance.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import com.edupulse.attendance.entity.Attendance;
+
+public interface AttendanceRepository
+        extends JpaRepository<Attendance, Long> {
+
+}

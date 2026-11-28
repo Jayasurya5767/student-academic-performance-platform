@@ -1,0 +1,5 @@
+package com.edupulse.auth.controller;
+
+public class AuthController {
+
+}

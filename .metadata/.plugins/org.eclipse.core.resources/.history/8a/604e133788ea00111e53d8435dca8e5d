@@ -1,0 +1,5 @@
+package com.edupulse.auth.security;
+
+public class JwtAuthenticationFilter {
+
+}
